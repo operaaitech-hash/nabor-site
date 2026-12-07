@@ -1,4 +1,18 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /go/
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://nabor.app/sitemap.xml

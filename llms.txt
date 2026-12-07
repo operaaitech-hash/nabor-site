@@ -1,0 +1,28 @@
+# Nabor
+
+> Nabor, "Know Your City", is a free iPhone app that shows live London updates from Transport for London, the Environment Agency and the Met Office, plus reviewed community reports, on one calm map with the source and status on every item. Made by NABOR LIMITED, London. App Store: https://apps.apple.com/gb/app/nabor/id6838864998
+
+## Site
+
+- [Home](https://nabor.app/): What Nabor is and how the live map works
+- [Platform](https://nabor.app/platform): The app, its sources and the incident lifecycle
+- [Governance](https://nabor.app/governance): How community reports are moderated and labelled
+- [Organisations](https://nabor.app/enterprise): Nabor for security, venues and operations teams
+- [Public sector](https://nabor.app/public-sector): Pilots with councils and public bodies
+- [Pricing](https://nabor.app/pricing): Free app and Nabor Plus at £5.99 a month or £49.99 a year
+- [About](https://nabor.app/about): The founders
+- [Guides index](https://nabor.app/guides/): Every guide, comparison and feature page
+
+## Guides
+
+- [How to check crime in your area in London, and how to read what you find](https://nabor.app/guides/how-to-check-crime-in-my-area/): The three places that hold London crime data, Police.uk, the Met's dashboard and the ONS, how far behind they run, and how to read the categories without being misled.
+- [Is Hackney safe at night? What the police data says, street by street](https://nabor.app/guides/is-hackney-safe-at-night/): Police.uk recorded 1,563 crimes within a mile of Hackney Central in September 2026. What those numbers mean at night, where the busy spots are, and how to check your own street.
+- [Is the Tube safe at night? Night Tube lines, staffing and how to report trouble](https://nabor.app/guides/is-the-tube-safe-at-night/): Which lines run the Night Tube, who is on the platform at 2am, how to text the British Transport Police on 61016, and what to do if you feel unsafe on a late train.
+
+## Features
+
+- [Alert zones in Nabor, how to set one up and what it will tell you](https://nabor.app/features/alert-zones/): What a Nabor alert zone is, the radius options from 0.1 to 2 miles, which categories and severities you can filter, quiet hours, and what Nabor Plus adds.
+- [Community reports on Nabor, how they are reviewed before anyone sees them](https://nabor.app/features/community-reports/): How to submit a report in Nabor, what a moderator checks before it goes public, the difference between reviewed and confirmed, and how your location and photos are protected.
+- [The Nabor live map of London, and where every pin comes from](https://nabor.app/features/live-map/): How the Nabor live map works, which sources feed it, what the labels on each pin mean, and what it deliberately leaves out.
+- [Live video in Nabor, how a stream goes from your phone to the map](https://nabor.app/features/live-video/): How live video works in Nabor, the moderator-first approval, the 15 minute cap, sound off by default, no recording, and the rules that keep it safe.
+- [The official sources behind Nabor, and how often each one updates](https://nabor.app/features/official-sources/): Exactly which official feeds Nabor uses for London, TfL, the Environment Agency, the Met Office and Police.uk, what each covers, how often it refreshes, and what Nabor refuses to fake.
