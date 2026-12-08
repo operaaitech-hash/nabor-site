@@ -35,22 +35,18 @@
     <link rel="preload" as="image" href="/images/scenes/hand-map@1.5x.webp" type="image/webp" media="(min-width: 1024px)" />
     <link rel="preload" as="image" href="/images/scenes/hand-map.webp" type="image/webp" media="(max-width: 1023px)" />
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "NABOR LIMITED",
-        "alternateName": "Nabor",
-        "url": "https://nabor.app/",
-        "logo": "https://nabor.app/images/logo-512.png",
-        "email": "hello@nabor.app",
-        "address": { "@type": "PostalAddress", "addressCountry": "GB" }
-      }
+      {"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://nabor.app/#organization", "name": "Nabor", "legalName": "NABOR LIMITED", "url": "https://nabor.app/", "logo": {"@type": "ImageObject", "url": "https://nabor.app/images/logo-512.png", "width": 512, "height": 512}, "description": "Nabor is a live map of London: official updates from TfL, the Environment Agency and the Met Office, plus reviewed community reports, with alerts for the areas you care about.", "slogan": "Know your city.", "email": "hello@nabor.app", "areaServed": {"@type": "City", "name": "London"}, "address": {"@type": "PostalAddress", "addressCountry": "GB"}, "identifier": {"@type": "PropertyValue", "name": "Companies House number", "value": "17077058"}, "founder": [{"@type": "Person", "@id": "https://nabor.app/about/oliver-hammond/#person", "name": "Oliver Hammond", "url": "https://nabor.app/about/oliver-hammond/", "sameAs": ["https://www.linkedin.com/in/oliverhammondopera"]}, {"@type": "Person", "name": "Norbert Növényi Jr."}, {"@type": "Person", "name": "Abdulazeez Mobolaji Adeshoye"}], "sameAs": ["https://apps.apple.com/gb/app/nabor/id6838864998", "https://find-and-update.company-information.service.gov.uk/company/17077058"]}, {"@type": "WebSite", "@id": "https://nabor.app/#website", "url": "https://nabor.app/", "name": "Nabor", "publisher": {"@id": "https://nabor.app/#organization"}, "inLanguage": "en-GB"}, {"@type": "MobileApplication", "@id": "https://nabor.app/#app", "name": "Nabor", "operatingSystem": "iOS", "applicationCategory": "NavigationApplication", "url": "https://nabor.app/", "installUrl": "https://apps.apple.com/gb/app/nabor/id6838864998", "downloadUrl": "https://apps.apple.com/gb/app/nabor/id6838864998", "description": "Live London updates from official sources and reviewed community reports on one map, with alerts for the areas you choose.", "image": "https://nabor.app/images/logo-512.png", "publisher": {"@id": "https://nabor.app/#organization"}, "countriesSupported": "GB", "offers": [{"@type": "Offer", "name": "Nabor", "price": "0", "priceCurrency": "GBP"}, {"@type": "Offer", "name": "Nabor Plus, monthly", "price": "5.99", "priceCurrency": "GBP", "description": "In-app subscription, 7 day free trial"}, {"@type": "Offer", "name": "Nabor Plus, yearly", "price": "49.99", "priceCurrency": "GBP", "description": "In-app subscription, 7 day free trial"}]}]}
     </script>
     <script type="module" crossorigin src="/assets/index-DlvDmbJa.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-D7c-oBpT.css">
   </head>
   <body>
     <div id="root"></div>
-    <noscript>Nabor needs JavaScript to display this site. Contact us at hello@nabor.app.</noscript>
+    <noscript>
+      <h1>Nabor: know your city</h1>
+      <p>Nabor is a live map of London for iPhone. It brings official updates from TfL, the Environment Agency and the Met Office together with reviewed community reports, and sends alerts for the areas you choose. Nabor is free on the App Store, with Nabor Plus for more alert zones and longer history. It is not an emergency service: in an emergency call 999.</p>
+      <p><a href="https://apps.apple.com/gb/app/nabor/id6838864998">Nabor on the App Store</a> · <a href="/guides/">Guides to London safety, crime data and disruption</a> · <a href="/about">About Nabor</a> · hello@nabor.app</p>
+      <p>This site needs JavaScript for the full experience.</p>
+    </noscript>
   </body>
 </html>
