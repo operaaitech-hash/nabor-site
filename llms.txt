@@ -18,6 +18,12 @@
 - [How to check crime in your area in London, and how to read what you find](https://nabor.app/guides/how-to-check-crime-in-my-area/): The three places that hold London crime data, Police.uk, the Met's dashboard and the ONS, how far behind they run, and how to read the categories without being misled.
 - [Is Hackney safe at night? What the police data says, street by street](https://nabor.app/guides/is-hackney-safe-at-night/): Police.uk recorded 1,563 crimes within a mile of Hackney Central in September 2026. What those numbers mean at night, where the busy spots are, and how to check your own street.
 - [Is the Tube safe at night? Night Tube lines, staffing and how to report trouble](https://nabor.app/guides/is-the-tube-safe-at-night/): Which lines run the Night Tube, who is on the platform at 2am, how to text the British Transport Police on 61016, and what to do if you feel unsafe on a late train.
+- [Is there a Tube strike today? The next dates, and how to check on the morning](https://nabor.app/guides/is-there-a-tube-strike-today/): Today's answer and TfL's announced Tube strike dates, what runs during a strike, how to check on the morning, and how to be told before you leave the house.
+- [London flood risk by postcode, how to check it and what the warnings mean](https://nabor.app/guides/london-flood-risk-by-postcode/): The gov.uk service that gives long-term flood risk for a postcode, the live Environment Agency warnings, what alert, warning and severe warning mean, and why surface water is London's real risk.
+
+## Comparisons
+
+- [Police.uk vs Nabor, what each one is for and why you need both](https://nabor.app/compare/nabor-vs-police-uk/): Police.uk is the official record, monthly and two months behind. Nabor is what is happening now. How they differ, where Police.uk is better, and how Nabor uses its data.
 
 ## Features
 
