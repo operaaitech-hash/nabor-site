@@ -1,28 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nabor.app/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/platform</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/governance</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/enterprise</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/public-sector</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/pricing</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/about</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/contact</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/privacy</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/terms</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/guidelines</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/support</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://nabor.app/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/platform</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/governance</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/enterprise</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/public-sector</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/pricing</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/about</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/contact</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/privacy</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/terms</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/guidelines</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/support</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://nabor.app/features/alert-zones/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://nabor.app/features/community-reports/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://nabor.app/guides/how-to-check-crime-in-my-area/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://nabor.app/guides/is-hackney-safe-at-night/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://nabor.app/guides/is-stratford-safe/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://nabor.app/guides/is-the-tube-safe-at-night/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://nabor.app/guides/is-there-a-tube-strike-today/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://nabor.app/features/live-map/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://nabor.app/features/live-video/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://nabor.app/guides/london-flood-risk-by-postcode/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://nabor.app/compare/nabor-vs-citizen/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/compare/nabor-vs-nextdoor/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://nabor.app/compare/nabor-vs-police-uk/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://nabor.app/features/official-sources/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://nabor.app/guides/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://nabor.app/about/oliver-hammond/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://nabor.app/guides/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://nabor.app/about/oliver-hammond/</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
