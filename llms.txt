@@ -16,6 +16,7 @@
 ## Guides
 
 - [How to check crime in your area in London, and how to read what you find](https://nabor.app/guides/how-to-check-crime-in-my-area/): The three places that hold London crime data, Police.uk, the Met's dashboard and the ONS, how far behind they run, and how to read the categories without being misled.
+- [Is Croydon safe? The crime rate for the town centre, and how it compares](https://nabor.app/guides/is-croydon-safe/): Police.uk recorded 1,290 crimes within a mile of Croydon town centre in October 2026. What that means, where it clusters, and how Croydon compares with London.
 - [Is Hackney safe at night? What the police data says, street by street](https://nabor.app/guides/is-hackney-safe-at-night/): Police.uk recorded 1,563 crimes within a mile of Hackney Central in September 2026. What those numbers mean at night, where the busy spots are, and how to check your own street.
 - [Is Stratford safe at night? Westfield, the station and the streets around them](https://nabor.app/guides/is-stratford-safe/): Police.uk recorded 1,232 crimes within a mile of Stratford station in October 2026. What Westfield and the interchange do to the numbers, and what Stratford is like at night.
 - [Is the Tube safe at night? Night Tube lines, staffing and how to report trouble](https://nabor.app/guides/is-the-tube-safe-at-night/): Which lines run the Night Tube, who is on the platform at 2am, how to text the British Transport Police on 61016, and what to do if you feel unsafe on a late train.
@@ -25,8 +26,10 @@
 ## Comparisons
 
 - [Citizen app in the UK, is there a London version and how Nabor compares](https://nabor.app/compare/nabor-vs-citizen/): Citizen is not available in the UK. What it does in the US and Canada, why the same model does not transfer to London, and what Nabor does instead.
+- [Citymapper vs Nabor, journey planning against knowing what is going on](https://nabor.app/compare/nabor-vs-citymapper/): Citymapper plans your route and alerts you about lines you follow. Nabor shows disruption, floods, weather and reviewed reports around a place. Which to open.
 - [Nextdoor vs Nabor for London, which one to open when something is happening](https://nabor.app/compare/nabor-vs-nextdoor/): Nextdoor is a neighbourhood social network. Nabor is an incident map with official sources and moderated reports. Where each is better, with no spin.
 - [Police.uk vs Nabor, what each one is for and why you need both](https://nabor.app/compare/nabor-vs-police-uk/): Police.uk is the official record, monthly and two months behind. Nabor is what is happening now. How they differ, where Police.uk is better, and how Nabor uses its data.
+- [Ring Neighbours in the UK, what it does since the October launch, and how Nabor compares](https://nabor.app/compare/nabor-vs-ring-neighbors/): Ring Neighbours launched in the UK on 21 October 2026, free and without a doorbell. What it does, what it held back, and where Nabor is different.
 
 ## Features
 
