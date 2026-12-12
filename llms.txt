@@ -16,12 +16,15 @@
 ## Guides
 
 - [How to check crime in your area in London, and how to read what you find](https://nabor.app/guides/how-to-check-crime-in-my-area/): The three places that hold London crime data, Police.uk, the Met's dashboard and the ONS, how far behind they run, and how to read the categories without being misled.
+- [How to report a crime in London without calling 999](https://nabor.app/guides/how-to-report-a-crime-without-calling-999/): 101, the Met's online form, Crimestoppers for anonymity, 61016 for the Tube and trains, Report Fraud for scams. Which to use for what, and what happens after you report.
 - [Is Croydon safe? The crime rate for the town centre, and how it compares](https://nabor.app/guides/is-croydon-safe/): Police.uk recorded 1,290 crimes within a mile of Croydon town centre in October 2026. What that means, where it clusters, and how Croydon compares with London.
 - [Is Hackney safe at night? What the police data says, street by street](https://nabor.app/guides/is-hackney-safe-at-night/): Police.uk recorded 1,563 crimes within a mile of Hackney Central in September 2026. What those numbers mean at night, where the busy spots are, and how to check your own street.
 - [Is Stratford safe at night? Westfield, the station and the streets around them](https://nabor.app/guides/is-stratford-safe/): Police.uk recorded 1,232 crimes within a mile of Stratford station in October 2026. What Westfield and the interchange do to the numbers, and what Stratford is like at night.
 - [Is the Tube safe at night? Night Tube lines, staffing and how to report trouble](https://nabor.app/guides/is-the-tube-safe-at-night/): Which lines run the Night Tube, who is on the platform at 2am, how to text the British Transport Police on 61016, and what to do if you feel unsafe on a late train.
 - [Is there a Tube strike today? The next dates, and how to check on the morning](https://nabor.app/guides/is-there-a-tube-strike-today/): Today's answer and TfL's announced Tube strike dates, what runs during a strike, how to check on the morning, and how to be told before you leave the house.
 - [London flood risk by postcode, how to check it and what the warnings mean](https://nabor.app/guides/london-flood-risk-by-postcode/): The gov.uk service that gives long-term flood risk for a postcode, the live Environment Agency warnings, what alert, warning and severe warning mean, and why surface water is London's real risk.
+- [What are the safest areas in London? Fifteen centres compared on the police data](https://nabor.app/guides/safest-areas-in-london/): Police.uk counts for October 2026 within a mile of fifteen London centres, from 297 around Richmond to 4,778 around Oxford Circus, with the method and the catches explained.
+- [Why is the road closed near me? How to find out in London, and how long it will last](https://nabor.app/guides/why-is-the-road-closed-near-me-london/): The four reasons a London road closes, where each one is published, TfL's traffic status, the borough roadworks map, police cordons and events, and how to be told next time before you set off.
 
 ## Comparisons
 
