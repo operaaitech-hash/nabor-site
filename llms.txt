@@ -34,7 +34,7 @@
 
 ## Comparisons
 
-- [Citizen app in the UK, is there a London version and how Nabor compares](https://nabor.app/compare/nabor-vs-citizen/): Citizen is not available in the UK. What it does in the US and Canada, why the same model does not transfer to London, and what Nabor does instead.
+- [Is there a UK version of the Citizen app? No, and what London has instead](https://nabor.app/compare/nabor-vs-citizen/): There is no UK version of Citizen. It covers the US and Canada and is not on the UK App Store. Why, the UK apps people confuse with it, and what London has.
 - [Citymapper vs Nabor, journey planning against knowing what is going on](https://nabor.app/compare/nabor-vs-citymapper/): Citymapper plans your route and alerts you about lines you follow. Nabor shows disruption, floods, weather and reviewed reports around a place. Which to open.
 - [Nextdoor vs Nabor for London, which one to open when something is happening](https://nabor.app/compare/nabor-vs-nextdoor/): Nextdoor is a neighbourhood social network. Nabor is an incident map with official sources and moderated reports. Where each is better, with no spin.
 - [Police.uk vs Nabor, what each one is for and why you need both](https://nabor.app/compare/nabor-vs-police-uk/): Police.uk is the official record, monthly and two months behind. Nabor is what is happening now. How they differ, where Police.uk is better, and how Nabor uses its data.
