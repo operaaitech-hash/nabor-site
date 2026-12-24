@@ -39,14 +39,14 @@
 - [Is there a UK version of the Citizen app? No, and what London has instead](https://nabor.app/compare/nabor-vs-citizen/): There is no UK version of Citizen. It covers the US and Canada and is not on the UK App Store. Why, the UK apps people confuse with it, and what London has.
 - [Citymapper vs Nabor, journey planning against knowing what is going on](https://nabor.app/compare/nabor-vs-citymapper/): Citymapper plans your route and alerts you about lines you follow. Nabor shows disruption, floods, weather and reviewed reports around a place. Which to open.
 - [Nextdoor vs Nabor for London, which one to open when something is happening](https://nabor.app/compare/nabor-vs-nextdoor/): Nextdoor is a neighbourhood social network. Nabor is an incident map with official sources and moderated reports. Where each is better, with no spin.
-- [Police.uk vs Nabor, what each one is for and why you need both](https://nabor.app/compare/nabor-vs-police-uk/): Police.uk is the official record, monthly and two months behind. Nabor is what is happening now. How they differ, where Police.uk is better, and how Nabor uses its data.
+- [Police.uk crime map: how accurate is it, and is it live?](https://nabor.app/compare/nabor-vs-police-uk/): Police.uk moves each crime to a map point covering 8+ addresses and runs two months behind. How accurate it is, street by street, and what Nabor adds.
 - [Ring Neighbours UK: is it anonymous, and how it works](https://nabor.app/compare/nabor-vs-ring-neighbors/): Ring Neighbours has been in the UK since 21 October 2026. It is free, needs no doorbell, and hides your name and exact location. How Nabor differs.
 
 ## Features
 
 - [Location-based incident alerts for London: alert zones](https://nabor.app/features/alert-zones/): Nabor alert zones send a push alert when TfL disruption, a flood or weather warning or a reviewed local report appears within 0.1 to 2 miles of your spot.
 - [Community reports on Nabor, how they are reviewed before anyone sees them](https://nabor.app/features/community-reports/): How to submit a report in Nabor, what a moderator checks before it goes public, the difference between reviewed and confirmed, and how your location and photos are protected.
-- [The Nabor live map of London, and where every pin comes from](https://nabor.app/features/live-map/): How the Nabor live map works, which sources feed it, what the labels on each pin mean, and what it deliberately leaves out.
+- [London live incident map: what is happening now, by source](https://nabor.app/features/live-map/): A free live map of London: TfL line and road status, flood and weather warnings and reviewed local reports, each pin labelled with its source.
 - [Live video in Nabor, how a stream goes from your phone to the map](https://nabor.app/features/live-video/): How live video works in Nabor, the moderator-first approval, the 15 minute cap, sound off by default, no recording, and the rules that keep it safe.
 - [The official sources behind Nabor, and how often each one updates](https://nabor.app/features/official-sources/): Exactly which official feeds Nabor uses for London, TfL, the Environment Agency, the Met Office and Police.uk, what each covers, how often it refreshes, and what Nabor refuses to fake.
 
