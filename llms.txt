@@ -32,6 +32,7 @@
 - [New Year's Eve in London: station closures and getting home](https://nabor.app/guides/new-years-eve-london-travel/): Most of TfL runs all night on 31 December at normal fares, but 11 central stations close or go exit-only from 18:00. The list, road closures and the way home.
 - [Safest areas in London to live in: all 32 boroughs ranked](https://nabor.app/guides/safest-areas-in-london/): Richmond upon Thames, at 59 crimes per 1,000 residents in the year to November 2026, against 100 for London. All 32 boroughs, with burglary and robbery.
 - [What to do if you see a stabbing in London, step by step](https://nabor.app/guides/what-to-do-if-you-see-a-stabbing/): Get safe, call 999, press hard on the wound and do not pull anything out. St John Ambulance's first aid steps and what to tell the call handler.
+- [What's going on near me in London right now? How to find out](https://nabor.app/guides/whats-going-on-near-me-london/): No single app shows it all, because no 999 service publishes a live feed. Where Londoners check sirens, police, closed roads, the Tube and floods nearby.
 - [Why is the road closed near me? How to find out in London, and how long it will last](https://nabor.app/guides/why-is-the-road-closed-near-me-london/): The four reasons a London road closes, where each one is published, TfL's traffic status, the borough roadworks map, police cordons and events, and how to be told next time before you set off.
 - [Why is a police helicopter circling my area at night?](https://nabor.app/guides/why-is-there-a-police-helicopter-over-my-house/): Usually a search: crews use thermal cameras to find a suspect or missing person, for up to 2 hours. How to tell it from the air ambulance and find out why.
 
@@ -49,7 +50,7 @@
 - [Community reports on Nabor, how they are reviewed before anyone sees them](https://nabor.app/features/community-reports/): How to submit a report in Nabor, what a moderator checks before it goes public, the difference between reviewed and confirmed, and how your location and photos are protected.
 - [London live incident map: what is happening now, by source](https://nabor.app/features/live-map/): A free live map of London: TfL line and road status, flood and weather warnings and reviewed local reports, each pin labelled with its source.
 - [Live video in Nabor, how a stream goes from your phone to the map](https://nabor.app/features/live-video/): How live video works in Nabor, the moderator-first approval, the 15 minute cap, sound off by default, no recording, and the rules that keep it safe.
-- [The official sources behind Nabor, and how often each one updates](https://nabor.app/features/official-sources/): Exactly which official feeds Nabor uses for London, TfL, the Environment Agency, the Met Office and Police.uk, what each covers, how often it refreshes, and what Nabor refuses to fake.
+- [Where Nabor's data comes from: TfL, EA, Met Office, Police.uk](https://nabor.app/features/official-sources/): Nabor maps London from four official feeds: TfL line status and roads, Environment Agency floods, Met Office warnings, and Police.uk as monthly history.
 
 ## Nabor for
 
