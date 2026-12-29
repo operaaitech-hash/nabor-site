@@ -39,7 +39,7 @@
 ## Comparisons
 
 - [Is there a UK version of the Citizen app? No, and what London has instead](https://nabor.app/compare/nabor-vs-citizen/): There is no UK version of Citizen. It covers the US and Canada and is not on the UK App Store. Why, the UK apps people confuse with it, and what London has.
-- [Citymapper vs Nabor, journey planning against knowing what is going on](https://nabor.app/compare/nabor-vs-citymapper/): Citymapper plans your route and alerts you about lines you follow. Nabor shows disruption, floods, weather and reviewed reports around a place. Which to open.
+- [Citymapper alternative for London alerts: how Nabor compares](https://nabor.app/compare/nabor-vs-citymapper/): Citymapper plans routes and alerts you about lines you follow. It does not alert you about a place, floods or weather. Nabor does, free on iPhone.
 - [Nextdoor vs Nabor for London, which one to open when something is happening](https://nabor.app/compare/nabor-vs-nextdoor/): Nextdoor is a neighbourhood social network. Nabor is an incident map with official sources and moderated reports. Where each is better, with no spin.
 - [Police.uk crime map: how accurate is it, and is it live?](https://nabor.app/compare/nabor-vs-police-uk/): Police.uk moves each crime to a map point covering 8+ addresses and runs two months behind. How accurate it is, street by street, and what Nabor adds.
 - [Ring Neighbours UK: is it anonymous, and how it works](https://nabor.app/compare/nabor-vs-ring-neighbors/): Ring Neighbours has been in the UK since 21 October 2026. It is free, needs no doorbell, and hides your name and exact location. How Nabor differs.
@@ -54,7 +54,7 @@
 
 ## Nabor for
 
-- [Nabor for delivery riders and couriers in London](https://nabor.app/for/delivery-riders/): TfL road closures, weather warnings and flood warnings for London on one map, with an alert zone on the patch you ride. What it shows and what it does not.
+- [Road closure alerts for London couriers and delivery riders](https://nabor.app/for/delivery-riders/): TfL road closures, Met Office weather and Environment Agency flood warnings for London on one map, with an alert for the patch you ride. Free on iPhone.
 - [Night shift in London: night services and getting home](https://nabor.app/for/night-shift-workers/): The Night Tube runs only on Friday and Saturday. On other nights it is the night bus, £1.85 with free changes for an hour. How to get to and from a night shift.
 - [Nabor for parents in London, the school run and the walk home](https://nabor.app/for/parents/): How London parents use Nabor to hear about road closures and weather warnings before the school run, and what it leaves out, such as School Streets.
 - [Incident alert platform for London venues and security teams](https://nabor.app/for/security-teams/): Nabor alerts London venue, hotel and security teams to TfL closures, Met Office and flood warnings and reviewed reports near each site. Paid pilots.
